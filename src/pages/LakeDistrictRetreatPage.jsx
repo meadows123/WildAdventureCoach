@@ -10,7 +10,7 @@ const LakeDistrictRetreatPage = () => {
   const [capacity, setCapacity] = useState(null);
 
   const API_URL = import.meta.env.VITE_API_URL ||
-    (import.meta.env.DEV ? 'http://localhost:4242' : '');
+    (import.meta.env.DEV ? 'http://localhost:4242' : '/api');
 
   useEffect(() => {
     fetch(`${API_URL}/retreat-capacity/${encodeURIComponent('Lake District Retreat')}`)

@@ -10,7 +10,7 @@ const ChamonixRetreatPage = () => {
 
   // API URL - for localhost, default to http://localhost:4242 if not set
   const API_URL = import.meta.env.VITE_API_URL || 
-    (import.meta.env.DEV ? 'http://localhost:4242' : '');
+    (import.meta.env.DEV ? 'http://localhost:4242' : '/api');
 
   // Fetch available spots on page load and set up auto-refresh
   useEffect(() => {

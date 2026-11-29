@@ -46,7 +46,7 @@ function loadDraft() {
 const LakeDistrictRegistrationPage = () => {
   const { toast } = useToast();
   const API_URL = import.meta.env.VITE_API_URL ||
-    (import.meta.env.DEV ? 'http://localhost:4242' : '');
+    (import.meta.env.DEV ? 'http://localhost:4242' : '/api');
 
   const draft = loadDraft();
   const [formData, setFormData] = useState({ ...DEFAULT_FORM_DATA, ...draft?.formData });

@@ -28,7 +28,7 @@ const BookingPage = () => {
   // API URL - for localhost, default to http://localhost:4242 if not set
   // In production, this should be empty string (relative URL) or the production API URL
   const API_URL = import.meta.env.VITE_API_URL || 
-    (import.meta.env.DEV ? 'http://localhost:4242' : '');
+    (import.meta.env.DEV ? 'http://localhost:4242' : '/api');
   
   // Get retreat from URL parameter
   const retreatParam = searchParams.get('retreat');

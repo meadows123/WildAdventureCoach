@@ -13,7 +13,7 @@ const RetreatsPage = () => {
 
   // API URL - for localhost, default to http://localhost:4242 if not set
   const API_URL = import.meta.env.VITE_API_URL || 
-    (import.meta.env.DEV ? 'http://localhost:4242' : '');
+    (import.meta.env.DEV ? 'http://localhost:4242' : '/api');
 
   // Map retreat titles to their database names
   // Database has: "Hiking & Yoga Retreat Chamonix" and "Hiking and Yoga Retreat - August"
